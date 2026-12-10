@@ -1,0 +1,291 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio / Proyek — Zilva Liskiyah</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="7eb89c4c52dc3dc3===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#3B82F6',
+        'accent-soft': '#EDF0FF',
+        'on-accent-soft': '#002E6A',
+        'light-primary': '#001432',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#13294B',
+        'light-on-primary-container': '#D7E3FF',
+        'light-secondary': '#0058BE',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D8E2FF',
+        'light-on-secondary-container': '#002E6A',
+        'light-tertiary': '#231000',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#FBF9FC',
+        'light-on-background': '#1B1B1E',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#DBD9DD',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F6',
+        'light-surface-container': '#EFEDF1',
+        'light-surface-container-high': '#E9E7EB',
+        'light-surface-container-highest': '#E3E2E5',
+        'light-on-surface': '#1B1B1E',
+        'light-surface-variant': '#E1E2EB',
+        'light-on-surface-variant': '#44474E',
+        'light-outline': '#74777F',
+        'light-outline-variant': '#C4C6CF',
+        'light-inverse-surface': '#303033',
+        'light-inverse-on-surface': '#F2F0F3',
+        'dark-primary': '#B2C7F1',
+        'dark-on-primary': '#1B3053',
+        'dark-primary-container': '#13294B',
+        'dark-on-primary-container': '#D7E3FF',
+        'dark-secondary': '#ADC6FF',
+        'dark-on-secondary': '#002E6A',
+        'dark-secondary-container': '#0566D9',
+        'dark-on-secondary-container': '#E6ECFF',
+        'dark-tertiary': '#F1BC8B',
+        'dark-on-tertiary': '#492904',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-background': '#121316',
+        'dark-on-background': '#E3E2E5',
+        'dark-surface': '#121316',
+        'dark-surface-dim': '#121316',
+        'dark-surface-bright': '#38393C',
+        'dark-surface-container-lowest': '#0D0E11',
+        'dark-surface-container-low': '#1B1B1E',
+        'dark-surface-container': '#1F1F22',
+        'dark-surface-container-high': '#292A2D',
+        'dark-surface-container-highest': '#343537',
+        'dark-on-surface': '#E3E2E5',
+        'dark-surface-variant': '#44474E',
+        'dark-on-surface-variant': '#C4C6CF',
+        'dark-outline': '#8E9099',
+        'dark-outline-variant': '#44474E',
+        'dark-inverse-surface': '#E3E2E5',
+        'dark-inverse-on-surface': '#303033',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Alata"', 'sans-serif'],
+        'headline': ['"Alata"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-secondary-container text-light-on-secondary-container font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Navigation Bar -->
+    <header class="sticky top-0 z-20 bg-light-outline-variant border-b border-light-outline">
+      <div class="max-w-6xl mx-auto px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="../beranda/Beranda.html" class="flex items-center gap-gutter-sm">
+          <span class="w-9 h-9 rounded bg-light-primary text-light-on-primary flex items-center justify-center font-headline text-title-md" aria-hidden="true">ZL</span>
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-primary">Zilva Liskiyah</span>
+        </a>
+        <nav aria-label="Navigasi utama" class="flex items-center gap-gutter-xl">
+          <a href="../beranda/Beranda.html" data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface hover:text-light-primary border-b-2 border-transparent pb-1 transition-colors duration-state-change">Beranda</a>
+          <a href="../tentang-saya/TentangSaya.html" data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface hover:text-light-primary border-b-2 border-transparent pb-1 transition-colors duration-state-change">Tentang Saya</a>
+          <a href="../portofolio-proyek/PortofolioProyek.html" aria-current="page" data-design-text-token="label-lg" class="font-body text-label-lg text-light-primary font-semibold border-b-2 border-light-primary pb-1">Portofolio</a>
+          <a href="../kontak/Kontak.html" data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface hover:text-light-primary border-b-2 border-transparent pb-1 transition-colors duration-state-change">Kontak</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1">
+      <div class="max-w-6xl mx-auto px-page-margin py-section flex flex-col gap-gutter-xl">
+
+        <!-- Header & Category Filters -->
+        <section class="flex flex-col gap-gutter-lg">
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary">Portofolio Proyek</h1>
+
+          <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filter kategori proyek">
+            <!-- COMPONENT: chip-filter-active -->
+            <button data-component-id="chip-filter-active" data-component-type="chip" data-component-variant="filter" data-filter="Semua" type="button" aria-pressed="true" class="filter-chip inline-flex items-center px-4 py-2 rounded-full bg-light-secondary text-light-on-secondary border border-light-secondary font-body text-label-md transition-colors duration-state-change">
+              <span data-design-text-token="label-md">Semua</span>
+            </button>
+
+            <!-- COMPONENT: chip-filter -->
+            <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" data-filter="UI/UX Design" type="button" aria-pressed="false" class="filter-chip inline-flex items-center px-4 py-2 rounded-full bg-light-surface text-light-on-surface-variant border border-light-outline-variant hover:border-light-secondary hover:text-light-secondary font-body text-label-md transition-colors duration-state-change">
+              <span data-design-text-token="label-md">UI/UX Design</span>
+            </button>
+
+            <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" data-filter="Mobile App" type="button" aria-pressed="false" class="filter-chip inline-flex items-center px-4 py-2 rounded-full bg-light-surface text-light-on-surface-variant border border-light-outline-variant hover:border-light-secondary hover:text-light-secondary font-body text-label-md transition-colors duration-state-change">
+              <span data-design-text-token="label-md">Mobile App</span>
+            </button>
+
+            <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" data-filter="Computer Vision" type="button" aria-pressed="false" class="filter-chip inline-flex items-center px-4 py-2 rounded-full bg-light-surface text-light-on-surface-variant border border-light-outline-variant hover:border-light-secondary hover:text-light-secondary font-body text-label-md transition-colors duration-state-change">
+              <span data-design-text-token="label-md">Computer Vision</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- 3-Column Project Cards Grid -->
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+
+          <!-- Project 1 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="UI/UX Design" class="project-card bg-light-surface border border-light-outline-variant rounded-md overflow-hidden flex flex-col justify-between h-full">
+            <div>
+              <div class="aspect-video w-full bg-light-surface-container-low border-b border-light-outline-variant overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDwuhcJokj_rsqa_bjsTyhjRTyf7bEC__0WAMubbnmg6GBp8hQw2EOM5OIL3kowxbzL43Smw6LOBqGzL5tRsPgEDvE6H5zLyVhVIsMyj-keuCeZF4o9YbXh1KsByChi1KK4hmA9ES6cRmEwHnbZVubX0B3rQLEi17o8-nkNCNhEVqQHIFfRJ6T5GgkcU6AWpJBChcQdbR35xS3TGjQagxF9jE1C-Uf8ogQy2zn9yplueNdi7cnx0-IzTBo0kg" alt="Pratinjau Dashboard Antrean Poliklinik SehatCeria" class="w-full h-full object-cover" data-stitch-original-src="9eae51b8dd867599===../../images/project_sehatceria.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="inline-flex self-start px-3 py-1 rounded-full bg-accent-soft text-on-accent-soft font-body text-label-sm">UI/UX Design</span>
+                <h2 data-design-text-token="title-lg" class="font-body text-title-lg text-light-on-surface">Dashboard Antrean Poliklinik SehatCeria</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Perancangan antarmuka dashboard staf poliklinik untuk memantau dan mengelola antrean pasien secara efisien.</p>
+              </div>
+            </div>
+            <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-surface-container">
+              <a href="#detail-sehatceria" data-design-text-token="label-lg" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-secondary hover:text-light-primary transition-colors duration-state-change">
+                <span>Lihat Detail</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Project 2 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="Mobile App" class="project-card bg-light-surface border border-light-outline-variant rounded-md overflow-hidden flex flex-col justify-between h-full">
+            <div>
+              <div class="aspect-video w-full bg-light-surface-container-low border-b border-light-outline-variant overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCd7I6vrVuPYdct4BfjblG1Lt0_t7pfVOBZ8Q43i5WUoMbtgpaWjaSdOc0jjrc1maBSe5ecWtCeIO02vtrSqldbRbD46h-CwdlULvf_fPbPKVPS8Irjn8jO4wciZb67hJnLNCjgwxL1HU1o_HRQyKWUGnoXPmE-v1AvJVTehAT1YIPODBThejF6J5fPKqYafsTUct-eyu-TVerLp7eV8f6HRzZGrQA1j9y9OKN-9oGSYr2p3zq-B-vpv0ilEA" alt="Pratinjau Aplikasi Pemesanan Burger Mobile" class="w-full h-full object-cover" data-stitch-original-src="3b05937206c75c25===../../images/project_burger_app.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="inline-flex self-start px-3 py-1 rounded-full bg-accent-soft text-on-accent-soft font-body text-label-sm">Mobile App</span>
+                <h2 data-design-text-token="title-lg" class="font-body text-title-lg text-light-on-surface">Aplikasi Pemesanan Burger Mobile</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Desain Hi-Fi aplikasi pemesanan makanan dengan katalog menu interaktif dan alur transaksi dalam mata uang Rupiah.</p>
+              </div>
+            </div>
+            <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-surface-container">
+              <a href="#detail-burger" data-design-text-token="label-lg" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-secondary hover:text-light-primary transition-colors duration-state-change">
+                <span>Lihat Detail</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Project 3 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="Computer Vision" class="project-card bg-light-surface border border-light-outline-variant rounded-md overflow-hidden flex flex-col justify-between h-full">
+            <div>
+              <div class="aspect-video w-full bg-light-surface-container-low border-b border-light-outline-variant overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCrIogt8SrApTp1HkikjBebM-X9v02afyyWzaoaPEEocdmrh8BodAK6DfNcSN4ucdc-cPOWJFZqNGMy_iaOsSIatwu7DZbgEOvvL1Zfl12ndnzf3gpTeukAKnyfGEBnHH4hb0NbkRYre_bwIzVuyuPDWHZGu2XVL19tqtBOmi5JPhb15DnOvAd9HowiORN6oebYaqm5jyku-o790bEv_K882Dm4NXpmnvcPazyw6IB-fEaO-0xCLMYgJBX7tQ" alt="Pratinjau Segmentasi dan Analisis Citra Paprika" class="w-full h-full object-cover" data-stitch-original-src="da67fd6d9cc05e9f===../../images/project_paprika_cv.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="inline-flex self-start px-3 py-1 rounded-full bg-accent-soft text-on-accent-soft font-body text-label-sm">Computer Vision</span>
+                <h2 data-design-text-token="title-lg" class="font-body text-title-lg text-light-on-surface">Segmentasi &amp; Analisis Citra Paprika</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Pipeline ekstraksi fitur dan segmentasi citra RGB, Thermal, serta UV menggunakan MATLAB untuk pemantauan kualitas.</p>
+              </div>
+            </div>
+            <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-surface-container">
+              <a href="#detail-paprika" data-design-text-token="label-lg" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-secondary hover:text-light-primary transition-colors duration-state-change">
+                <span>Lihat Detail</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+        </section>
+
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="mt-auto border-t border-light-outline bg-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-page-margin py-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md">
+        <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface">© 2026 Zilva Liskiyah · Teknik Informatika UNTAG Surabaya</span>
+        <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface">UI/UX Design &amp; Pengolahan Citra Digital</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var chips = document.querySelectorAll('.filter-chip');
+      var cards = document.querySelectorAll('.project-card');
+      chips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          var selected = chip.getAttribute('data-filter');
+          chips.forEach(function (c) {
+            var isSelected = c === chip;
+            c.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
+            if (isSelected) {
+              c.className = 'filter-chip inline-flex items-center px-4 py-2 rounded-full bg-light-secondary text-light-on-secondary border border-light-secondary font-body text-label-md transition-colors duration-state-change';
+            } else {
+              c.className = 'filter-chip inline-flex items-center px-4 py-2 rounded-full bg-light-surface text-light-on-surface-variant border border-light-outline-variant hover:border-light-secondary hover:text-light-secondary font-body text-label-md transition-colors duration-state-change';
+            }
+          });
+          cards.forEach(function (card) {
+            var cat = card.getAttribute('data-category');
+            if (selected === 'Semua' || cat === selected) {
+              card.classList.remove('hidden');
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
