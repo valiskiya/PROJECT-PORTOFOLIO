@@ -15,7 +15,7 @@ export function BerandaPage({ onNavigate }: BerandaPageProps) {
             src={PROFILE_IMAGE.src}
             alt={PROFILE_IMAGE.alt}
             fallbackTitle="Zilva Liskiyah"
-            className="w-full h-full aspect-square object-cover rounded-md bg-light-surface-container-low"
+            className="w-full h-full aspect-square object-cover object-top rounded-md bg-light-surface-container-low"
           />
         </div>
 

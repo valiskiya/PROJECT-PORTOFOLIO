@@ -26,7 +26,7 @@ export interface SkillItem {
 }
 
 export const PROFILE_IMAGE = {
-  src: '/src/assets/images/zilva_profile_1796915959339.jpg',
+  src: '/assets/aistudio/Gemini_Generated_Image_rmzoqrrmzoqrrmzo_12bc0520.jpeg',
   alt: 'Foto profil Zilva Liskiyah',
 };
 
